@@ -6,6 +6,9 @@
 #   - si el archivo tiene extensión sql se entiende que es el archivo de un 
 #   - nuevo procedimiento / función o pkg y le asigna permisos de ejecución y crea
 #     el sinónimo público para este objeto.
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#             forma de uso 03.permisospkg.sh RUTA_DIRECTORIO
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 
 set -euo pipefail

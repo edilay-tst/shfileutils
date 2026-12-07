@@ -1,6 +1,10 @@
 #!/bin/bash
-# Recorre la ruta recibida 
-#
+# Recorre la ruta recibida recursivamente 
+# en cada archivo encontrado camnbia el fin de línea de 
+# CTRLF por LF
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#             forma de uso 04.cambiaCTRLF_LF.sh RUTA_DIRECTORIO
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 #
 # 1. Validar que se pasó un argumento
 if [ -z "$1" ]; then
@@ -42,6 +46,6 @@ find "$TARGET_DIR" -type f -print0 | while IFS= read -r -d '' file; do
         ((convertidos+=1))
     fi
 done
-echo "Convertidos: $convertidos"
+
 echo "------------------------------------------------"
 echo "¡Proceso finalizado!"

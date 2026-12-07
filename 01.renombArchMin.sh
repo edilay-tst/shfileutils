@@ -3,6 +3,9 @@
 #Toma la ruta recibida y la lee recursivamente
 #cambia a mínúscula el nombre del archivo recibido
 #si el archivo tiene extensión pkg la cambia a sql
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#             forma de uso 01.renombArchMin.sh RUTA_DIRECTORIO
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 #
 #
 

@@ -3,14 +3,18 @@
 #Toma la ruta recibida y la lee recursivamente
 #por cada archivo separa el nombre de la extensión,
 #crea un directorio con el nombre del archivo en minúscula
+#si el archivo tiene extensión .pkg la cambia a .sql
 #y mueve el archivo a la carpeta creada
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#             forma de uso 05.movefiletofolder.sh RUTA_DIRECTORIO
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 
 set -euo pipefail
 
 usage() {
   cat <<'EOF'
 Uso:
-  ./01.renombArchMin.sh <ruta>
+  ./05.movefiletofolder.sh <ruta>
 
 Descripción:
   Recorre recursivamente la ruta dada:
@@ -72,13 +76,11 @@ while IFS= read -r -d '' item; do
 if  [ "$type_label" = "ARCHIVO" ];  then
    nuevoitem=$parent_path/$name_without_ext/$nuevonombre
    #crea el directorio con el nombre del archivo sin extensión y en minúsucla
-   echo mkdir $parent_path/$name_without_ext; 
-   #########################################################
-   #Mueve el archivo al directorio y pone el nombre del archivo en minúscula
-   #mv $item $parent_path/$name_without_ext/$nuevonombre
-   #########################################################
-   #Mueve el archivo al directorio conservando el nombre del archivo
-   echo mv $item $parent_path/$name_without_ext/$name
+   echo mkdir $parent_path/$name_without_ext
+   mkdir $parent_path/$name_without_ext
+   #Mueve el archivo al directorio y pone el nombre del archivo en minúsucla
+   mv $item $parent_path/$name_without_ext/$nuevonombre
+
    #cambia crtlf  x LF
    #sed -i 's/\r//' "$nuevoitem"
 

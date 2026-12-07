@@ -1,5 +1,9 @@
 #cambia la codificaciÛn del archivo de UTF-8 a Windows 1252
+# recibe solo el nomnbre de archivo, no una carpeta.
 #no cambia el caracter ù  conserva los caracteres con tilde y la Ò
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#             forma de uso 07.cambiaencode.sh nombrearchivo
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 #!/usr/bin/env bash
 set -euo pipefail
 

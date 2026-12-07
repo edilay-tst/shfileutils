@@ -4,6 +4,9 @@ set -euo pipefail
 #por cada archivo encontrado escribe el comentario de aplicación
 #y crea la sentencia de invocación del archivo
 #crea el archivo aplica_obj.sql para ejecutar en una BD Oracle
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+#             forma de uso 02.creaaplica.sh RUTA_DIRECTORIO
+#::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
 #
 #
 #
